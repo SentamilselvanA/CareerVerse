@@ -1,0 +1,428 @@
+{
+  "roles": [
+    {
+      "role": "Software Engineer",
+      "description": "Designs, develops, and maintains software systems across the full stack.",
+      "skills": [
+        {
+          "name": "Python",
+          "category": "Programming Language",
+          "level": "Beginner",
+          "description": "High-level, general-purpose programming language used in web, data, and AI development.",
+          "resources": [
+            {"title": "Python Official Documentation", "type": "Documentation", "url": "https://docs.python.org/3/"},
+            {"title": "Python for Everybody – Coursera", "type": "Course", "url": "https://www.coursera.org/specializations/python"},
+            {"title": "Automate the Boring Stuff with Python", "type": "Book", "url": "https://automatetheboringstuff.com/"},
+            {"title": "freeCodeCamp Python Tutorial", "type": "YouTube", "url": "https://www.youtube.com/watch?v=rfscVS0vtbw"}
+          ]
+        },
+        {
+          "name": "Java",
+          "category": "Programming Language",
+          "level": "Intermediate",
+          "description": "Object-oriented language widely used in enterprise backend and Android development.",
+          "resources": [
+            {"title": "Java Official Documentation", "type": "Documentation", "url": "https://docs.oracle.com/en/java/"},
+            {"title": "Java Programming Masterclass – Udemy", "type": "Course", "url": "https://www.udemy.com/course/java-the-complete-java-developer-course/"},
+            {"title": "Effective Java by Joshua Bloch", "type": "Book", "url": "https://www.oreilly.com/library/view/effective-java/9780134686097/"}
+          ]
+        },
+        {
+          "name": "Data Structures",
+          "category": "Computer Science Fundamentals",
+          "level": "Intermediate",
+          "description": "Arrays, linked lists, trees, graphs, hash maps — essential for coding interviews and system design.",
+          "resources": [
+            {"title": "LeetCode Data Structures", "type": "Practice", "url": "https://leetcode.com/explore/learn/"},
+            {"title": "Data Structures – GeeksForGeeks", "type": "Documentation", "url": "https://www.geeksforgeeks.org/data-structures/"},
+            {"title": "Algorithms Part I – Princeton (Coursera)", "type": "Course", "url": "https://www.coursera.org/learn/algorithms-part1"}
+          ]
+        },
+        {
+          "name": "SQL",
+          "category": "Database",
+          "level": "Beginner",
+          "description": "Structured Query Language for relational databases — SELECT, JOIN, indexes, transactions.",
+          "resources": [
+            {"title": "SQLZoo Interactive Tutorial", "type": "Practice", "url": "https://sqlzoo.net/"},
+            {"title": "Mode SQL Tutorial", "type": "Documentation", "url": "https://mode.com/sql-tutorial/"},
+            {"title": "PostgreSQL Official Docs", "type": "Documentation", "url": "https://www.postgresql.org/docs/"}
+          ]
+        },
+        {
+          "name": "System Design",
+          "category": "Architecture",
+          "level": "Advanced",
+          "description": "Designing scalable distributed systems — load balancing, caching, databases, microservices.",
+          "resources": [
+            {"title": "System Design Primer – GitHub", "type": "Documentation", "url": "https://github.com/donnemartin/system-design-primer"},
+            {"title": "Designing Data-Intensive Applications", "type": "Book", "url": "https://dataintensive.net/"},
+            {"title": "Grokking System Design – Educative", "type": "Course", "url": "https://www.educative.io/courses/grokking-the-system-design-interview"}
+          ]
+        },
+        {
+          "name": "Git",
+          "category": "DevOps",
+          "level": "Beginner",
+          "description": "Version control system for tracking code changes and collaborating with teams.",
+          "resources": [
+            {"title": "Pro Git Book", "type": "Book", "url": "https://git-scm.com/book/en/v2"},
+            {"title": "GitHub Learning Lab", "type": "Practice", "url": "https://lab.github.com/"},
+            {"title": "Git Branching – Learn Git Branching", "type": "Practice", "url": "https://learngitbranching.js.org/"}
+          ]
+        },
+        {
+          "name": "Docker",
+          "category": "DevOps",
+          "level": "Intermediate",
+          "description": "Containerization platform for packaging and deploying applications consistently.",
+          "resources": [
+            {"title": "Docker Official Documentation", "type": "Documentation", "url": "https://docs.docker.com/"},
+            {"title": "Docker for Beginners – freeCodeCamp", "type": "YouTube", "url": "https://www.youtube.com/watch?v=fqMOX6JJhGo"},
+            {"title": "Play with Docker", "type": "Practice", "url": "https://labs.play-with-docker.com/"}
+          ]
+        }
+      ]
+    },
+    {
+      "role": "AI Engineer",
+      "description": "Builds AI-powered applications using machine learning, deep learning, and LLM frameworks.",
+      "skills": [
+        {
+          "name": "Machine Learning",
+          "category": "AI/ML",
+          "level": "Intermediate",
+          "description": "Supervised, unsupervised, and reinforcement learning algorithms and model evaluation.",
+          "resources": [
+            {"title": "Machine Learning – Andrew Ng (Coursera)", "type": "Course", "url": "https://www.coursera.org/specializations/machine-learning-introduction"},
+            {"title": "Scikit-learn Documentation", "type": "Documentation", "url": "https://scikit-learn.org/stable/"},
+            {"title": "Hands-On Machine Learning – O'Reilly", "type": "Book", "url": "https://www.oreilly.com/library/view/hands-on-machine-learning/9781492032632/"}
+          ]
+        },
+        {
+          "name": "Deep Learning",
+          "category": "AI/ML",
+          "level": "Advanced",
+          "description": "Neural networks, CNNs, RNNs, transformers — implemented with PyTorch or TensorFlow.",
+          "resources": [
+            {"title": "Deep Learning Specialization – Coursera", "type": "Course", "url": "https://www.coursera.org/specializations/deep-learning"},
+            {"title": "PyTorch Official Tutorials", "type": "Documentation", "url": "https://pytorch.org/tutorials/"},
+            {"title": "fast.ai Practical Deep Learning", "type": "Course", "url": "https://course.fast.ai/"}
+          ]
+        },
+        {
+          "name": "LLM",
+          "category": "AI/ML",
+          "level": "Advanced",
+          "description": "Large Language Models — prompting, fine-tuning, RAG, evaluation, and deployment.",
+          "resources": [
+            {"title": "LLM University – Cohere", "type": "Course", "url": "https://llm.university/"},
+            {"title": "Hugging Face NLP Course", "type": "Course", "url": "https://huggingface.co/learn/nlp-course/"},
+            {"title": "Building LLM Applications – DeepLearning.AI", "type": "Course", "url": "https://www.deeplearning.ai/short-courses/"}
+          ]
+        },
+        {
+          "name": "LangChain",
+          "category": "AI Framework",
+          "level": "Intermediate",
+          "description": "Framework for building LLM-powered applications with chains, agents, and memory.",
+          "resources": [
+            {"title": "LangChain Official Documentation", "type": "Documentation", "url": "https://python.langchain.com/docs/"},
+            {"title": "LangChain Crash Course – YouTube", "type": "YouTube", "url": "https://www.youtube.com/watch?v=LbT1yp6quS8"},
+            {"title": "LangChain Cookbook – GitHub", "type": "Documentation", "url": "https://github.com/langchain-ai/langchain/tree/master/cookbook"}
+          ]
+        },
+        {
+          "name": "LangGraph",
+          "category": "AI Framework",
+          "level": "Advanced",
+          "description": "Stateful multi-agent orchestration framework built on top of LangChain.",
+          "resources": [
+            {"title": "LangGraph Official Documentation", "type": "Documentation", "url": "https://langchain-ai.github.io/langgraph/"},
+            {"title": "LangGraph Tutorial – DeepLearning.AI", "type": "Course", "url": "https://www.deeplearning.ai/short-courses/ai-agents-in-langgraph/"}
+          ]
+        },
+        {
+          "name": "Vector Databases",
+          "category": "AI Infrastructure",
+          "level": "Intermediate",
+          "description": "FAISS, Pinecone, Weaviate, Chroma — storing and retrieving embeddings for RAG pipelines.",
+          "resources": [
+            {"title": "FAISS Documentation – Meta AI", "type": "Documentation", "url": "https://faiss.ai/"},
+            {"title": "Pinecone Learning Center", "type": "Documentation", "url": "https://www.pinecone.io/learn/"},
+            {"title": "Vector Databases Explained – YouTube", "type": "YouTube", "url": "https://www.youtube.com/watch?v=klTvEwg3oJ4"}
+          ]
+        },
+        {
+          "name": "RAG",
+          "category": "AI Pattern",
+          "level": "Advanced",
+          "description": "Retrieval-Augmented Generation — combining vector search with LLMs for grounded responses.",
+          "resources": [
+            {"title": "RAG from Scratch – LangChain YouTube", "type": "YouTube", "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8"},
+            {"title": "Building RAG Applications – DeepLearning.AI", "type": "Course", "url": "https://www.deeplearning.ai/short-courses/building-and-evaluating-advanced-rag/"}
+          ]
+        },
+        {
+          "name": "Ollama",
+          "category": "AI Infrastructure",
+          "level": "Beginner",
+          "description": "Run open-source LLMs locally — llama3.2, mistral, phi3, gemma2.",
+          "resources": [
+            {"title": "Ollama Official Documentation", "type": "Documentation", "url": "https://ollama.com/"},
+            {"title": "Ollama GitHub Repository", "type": "Documentation", "url": "https://github.com/ollama/ollama"}
+          ]
+        }
+      ]
+    },
+    {
+      "role": "Frontend Developer",
+      "description": "Builds user interfaces and web experiences using modern JavaScript frameworks.",
+      "skills": [
+        {
+          "name": "HTML",
+          "category": "Web Fundamentals",
+          "level": "Beginner",
+          "description": "HyperText Markup Language — the structure of every web page.",
+          "resources": [
+            {"title": "MDN HTML Documentation", "type": "Documentation", "url": "https://developer.mozilla.org/en-US/docs/Web/HTML"},
+            {"title": "HTML Full Course – freeCodeCamp", "type": "YouTube", "url": "https://www.youtube.com/watch?v=pQN-pnXPaVg"}
+          ]
+        },
+        {
+          "name": "CSS",
+          "category": "Web Fundamentals",
+          "level": "Beginner",
+          "description": "Cascading Style Sheets — layout, flexbox, grid, animations, responsive design.",
+          "resources": [
+            {"title": "MDN CSS Documentation", "type": "Documentation", "url": "https://developer.mozilla.org/en-US/docs/Web/CSS"},
+            {"title": "CSS Tricks", "type": "Documentation", "url": "https://css-tricks.com/"},
+            {"title": "Flexbox Froggy", "type": "Practice", "url": "https://flexboxfroggy.com/"}
+          ]
+        },
+        {
+          "name": "JavaScript",
+          "category": "Programming Language",
+          "level": "Beginner",
+          "description": "The language of the web — DOM manipulation, async/await, ES6+, event handling.",
+          "resources": [
+            {"title": "JavaScript.info", "type": "Documentation", "url": "https://javascript.info/"},
+            {"title": "MDN JavaScript Guide", "type": "Documentation", "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"},
+            {"title": "JavaScript Full Course – freeCodeCamp", "type": "YouTube", "url": "https://www.youtube.com/watch?v=PkZNo7MFNFg"}
+          ]
+        },
+        {
+          "name": "React",
+          "category": "Frontend Framework",
+          "level": "Intermediate",
+          "description": "Component-based UI library — hooks, state management, React Router, React Query.",
+          "resources": [
+            {"title": "React Official Documentation", "type": "Documentation", "url": "https://react.dev/"},
+            {"title": "React Full Course – Traversy Media", "type": "YouTube", "url": "https://www.youtube.com/watch?v=w7ejDZ8SWv8"},
+            {"title": "Epic React – Kent C. Dodds", "type": "Course", "url": "https://epicreact.dev/"}
+          ]
+        },
+        {
+          "name": "TypeScript",
+          "category": "Programming Language",
+          "level": "Intermediate",
+          "description": "Typed superset of JavaScript — interfaces, generics, type guards, strict mode.",
+          "resources": [
+            {"title": "TypeScript Official Documentation", "type": "Documentation", "url": "https://www.typescriptlang.org/docs/"},
+            {"title": "TypeScript Deep Dive", "type": "Book", "url": "https://basarat.gitbook.io/typescript/"},
+            {"title": "TypeScript Full Course – freeCodeCamp", "type": "YouTube", "url": "https://www.youtube.com/watch?v=30LWjhZzg50"}
+          ]
+        },
+        {
+          "name": "TailwindCSS",
+          "category": "CSS Framework",
+          "level": "Beginner",
+          "description": "Utility-first CSS framework for rapid UI development.",
+          "resources": [
+            {"title": "Tailwind CSS Documentation", "type": "Documentation", "url": "https://tailwindcss.com/docs"},
+            {"title": "Tailwind CSS Crash Course – Traversy Media", "type": "YouTube", "url": "https://www.youtube.com/watch?v=UBOj6rqRUME"}
+          ]
+        }
+      ]
+    },
+    {
+      "role": "Backend Developer",
+      "description": "Builds server-side APIs, databases, and infrastructure for web applications.",
+      "skills": [
+        {
+          "name": "FastAPI",
+          "category": "Backend Framework",
+          "level": "Intermediate",
+          "description": "Modern async Python web framework — Pydantic validation, OpenAPI docs, dependency injection.",
+          "resources": [
+            {"title": "FastAPI Official Documentation", "type": "Documentation", "url": "https://fastapi.tiangolo.com/"},
+            {"title": "FastAPI Full Course – freeCodeCamp", "type": "YouTube", "url": "https://www.youtube.com/watch?v=0sOvCWFmrtA"},
+            {"title": "FastAPI Beyond CRUD – GitHub", "type": "Documentation", "url": "https://github.com/jod35/fastapi-beyond-CRUD"}
+          ]
+        },
+        {
+          "name": "Spring Boot",
+          "category": "Backend Framework",
+          "level": "Intermediate",
+          "description": "Java framework for building production-ready REST APIs and microservices.",
+          "resources": [
+            {"title": "Spring Boot Official Documentation", "type": "Documentation", "url": "https://spring.io/projects/spring-boot"},
+            {"title": "Spring Boot Tutorial – Amigoscode", "type": "YouTube", "url": "https://www.youtube.com/watch?v=9SGDpanrc8U"}
+          ]
+        },
+        {
+          "name": "Node.js",
+          "category": "Backend Runtime",
+          "level": "Intermediate",
+          "description": "JavaScript runtime for server-side development — Express, Fastify, event loop.",
+          "resources": [
+            {"title": "Node.js Official Documentation", "type": "Documentation", "url": "https://nodejs.org/en/docs/"},
+            {"title": "Node.js Full Course – freeCodeCamp", "type": "YouTube", "url": "https://www.youtube.com/watch?v=Oe421EPjeBE"}
+          ]
+        },
+        {
+          "name": "PostgreSQL",
+          "category": "Database",
+          "level": "Intermediate",
+          "description": "Advanced open-source relational database — JSONB, full-text search, window functions.",
+          "resources": [
+            {"title": "PostgreSQL Official Documentation", "type": "Documentation", "url": "https://www.postgresql.org/docs/"},
+            {"title": "PostgreSQL Tutorial", "type": "Documentation", "url": "https://www.postgresqltutorial.com/"},
+            {"title": "PostgreSQL Full Course – freeCodeCamp", "type": "YouTube", "url": "https://www.youtube.com/watch?v=qw--VYLpxG4"}
+          ]
+        },
+        {
+          "name": "Redis",
+          "category": "Database",
+          "level": "Intermediate",
+          "description": "In-memory data store for caching, sessions, pub/sub, and rate limiting.",
+          "resources": [
+            {"title": "Redis Official Documentation", "type": "Documentation", "url": "https://redis.io/docs/"},
+            {"title": "Redis Crash Course – Traversy Media", "type": "YouTube", "url": "https://www.youtube.com/watch?v=jgpVdJB2sKQ"}
+          ]
+        },
+        {
+          "name": "REST API Design",
+          "category": "Architecture",
+          "level": "Intermediate",
+          "description": "RESTful API principles — HTTP methods, status codes, versioning, pagination, authentication.",
+          "resources": [
+            {"title": "REST API Design Best Practices", "type": "Documentation", "url": "https://restfulapi.net/"},
+            {"title": "HTTP Status Codes Reference", "type": "Documentation", "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"}
+          ]
+        }
+      ]
+    },
+    {
+      "role": "Data Scientist",
+      "description": "Extracts insights from data using statistics, machine learning, and visualization.",
+      "skills": [
+        {
+          "name": "Pandas",
+          "category": "Data Analysis",
+          "level": "Beginner",
+          "description": "Python library for data manipulation and analysis — DataFrames, groupby, merge.",
+          "resources": [
+            {"title": "Pandas Official Documentation", "type": "Documentation", "url": "https://pandas.pydata.org/docs/"},
+            {"title": "Pandas Tutorial – Kaggle", "type": "Course", "url": "https://www.kaggle.com/learn/pandas"}
+          ]
+        },
+        {
+          "name": "NumPy",
+          "category": "Data Analysis",
+          "level": "Beginner",
+          "description": "Numerical computing library — arrays, linear algebra, broadcasting.",
+          "resources": [
+            {"title": "NumPy Official Documentation", "type": "Documentation", "url": "https://numpy.org/doc/"},
+            {"title": "NumPy Tutorial – freeCodeCamp", "type": "YouTube", "url": "https://www.youtube.com/watch?v=QUT1VHiLmmI"}
+          ]
+        },
+        {
+          "name": "Data Visualization",
+          "category": "Data Analysis",
+          "level": "Beginner",
+          "description": "Matplotlib, Seaborn, Plotly — charts, dashboards, and storytelling with data.",
+          "resources": [
+            {"title": "Matplotlib Documentation", "type": "Documentation", "url": "https://matplotlib.org/stable/contents.html"},
+            {"title": "Seaborn Tutorial", "type": "Documentation", "url": "https://seaborn.pydata.org/tutorial.html"}
+          ]
+        },
+        {
+          "name": "Statistics",
+          "category": "Mathematics",
+          "level": "Intermediate",
+          "description": "Probability, hypothesis testing, regression, Bayesian inference for data science.",
+          "resources": [
+            {"title": "Statistics for Data Science – Khan Academy", "type": "Course", "url": "https://www.khanacademy.org/math/statistics-probability"},
+            {"title": "Think Stats – Free Book", "type": "Book", "url": "https://greenteapress.com/thinkstats2/"}
+          ]
+        }
+      ]
+    },
+    {
+      "role": "DevOps Engineer",
+      "description": "Automates infrastructure, CI/CD pipelines, and cloud deployments.",
+      "skills": [
+        {
+          "name": "Kubernetes",
+          "category": "DevOps",
+          "level": "Advanced",
+          "description": "Container orchestration — pods, deployments, services, ingress, Helm charts.",
+          "resources": [
+            {"title": "Kubernetes Official Documentation", "type": "Documentation", "url": "https://kubernetes.io/docs/"},
+            {"title": "Kubernetes Full Course – TechWorld with Nana", "type": "YouTube", "url": "https://www.youtube.com/watch?v=X48VuDVv0do"}
+          ]
+        },
+        {
+          "name": "AWS",
+          "category": "Cloud",
+          "level": "Intermediate",
+          "description": "Amazon Web Services — EC2, S3, Lambda, RDS, ECS, IAM, CloudFormation.",
+          "resources": [
+            {"title": "AWS Documentation", "type": "Documentation", "url": "https://docs.aws.amazon.com/"},
+            {"title": "AWS Certified Solutions Architect – freeCodeCamp", "type": "YouTube", "url": "https://www.youtube.com/watch?v=Ia-UEYYR44s"},
+            {"title": "AWS Free Tier", "type": "Practice", "url": "https://aws.amazon.com/free/"}
+          ]
+        },
+        {
+          "name": "CI/CD",
+          "category": "DevOps",
+          "level": "Intermediate",
+          "description": "GitHub Actions, GitLab CI, Jenkins — automated testing, building, and deployment pipelines.",
+          "resources": [
+            {"title": "GitHub Actions Documentation", "type": "Documentation", "url": "https://docs.github.com/en/actions"},
+            {"title": "CI/CD Pipeline Tutorial – TechWorld with Nana", "type": "YouTube", "url": "https://www.youtube.com/watch?v=R8_veQiYBjI"}
+          ]
+        },
+        {
+          "name": "Terraform",
+          "category": "Infrastructure as Code",
+          "level": "Advanced",
+          "description": "Infrastructure as Code — provision and manage cloud resources declaratively.",
+          "resources": [
+            {"title": "Terraform Official Documentation", "type": "Documentation", "url": "https://developer.hashicorp.com/terraform/docs"},
+            {"title": "Terraform Full Course – freeCodeCamp", "type": "YouTube", "url": "https://www.youtube.com/watch?v=SLB_c_ayRMo"}
+          ]
+        }
+      ]
+    }
+  ],
+  "certifications": [
+    {"name": "AWS Certified Solutions Architect", "provider": "Amazon", "level": "Associate", "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/"},
+    {"name": "Google Professional Data Engineer", "provider": "Google", "level": "Professional", "url": "https://cloud.google.com/certification/data-engineer"},
+    {"name": "Certified Kubernetes Administrator", "provider": "CNCF", "level": "Professional", "url": "https://www.cncf.io/certification/cka/"},
+    {"name": "TensorFlow Developer Certificate", "provider": "Google", "level": "Associate", "url": "https://www.tensorflow.org/certificate"},
+    {"name": "Meta Frontend Developer Certificate", "provider": "Meta", "level": "Professional", "url": "https://www.coursera.org/professional-certificates/meta-front-end-developer"}
+  ],
+  "learning_platforms": [
+    {"name": "Coursera", "url": "https://www.coursera.org/", "type": "Course Platform"},
+    {"name": "Udemy", "url": "https://www.udemy.com/", "type": "Course Platform"},
+    {"name": "freeCodeCamp", "url": "https://www.freecodecamp.org/", "type": "Free Learning"},
+    {"name": "LeetCode", "url": "https://leetcode.com/", "type": "Practice"},
+    {"name": "Kaggle", "url": "https://www.kaggle.com/", "type": "Data Science Practice"},
+    {"name": "HackerRank", "url": "https://www.hackerrank.com/", "type": "Practice"},
+    {"name": "The Odin Project", "url": "https://www.theodinproject.com/", "type": "Free Learning"},
+    {"name": "DeepLearning.AI", "url": "https://www.deeplearning.ai/", "type": "AI Courses"},
+    {"name": "Hugging Face", "url": "https://huggingface.co/learn", "type": "AI Learning"}
+  ]
+}
